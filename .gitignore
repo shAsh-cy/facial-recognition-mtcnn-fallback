@@ -1,0 +1,40 @@
+# ===== Python general =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# ===== Virtual environment =====
+venv/
+env/
+
+# ===== Environment & credentials =====
+.env
+
+# ===== Dataset & models =====
+dataset/
+models/
+*.onnx
+*.zip
+
+# ===== IDE & system files =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== Output files =====
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.avi
+
+# ===== Temporary / debug =====
+debug_*
+failed_*
+*.tmp

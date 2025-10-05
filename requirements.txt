@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pydantic
+python-dotenv
+opencv-python
+faiss-cpu
+insightface
